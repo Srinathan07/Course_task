@@ -1,0 +1,96 @@
+body{
+    background-color: rgb(110, 4, 139);
+}
+.centre1{
+    align-items: center;
+}
+.head1{
+    font-family: sans-serif;
+    text-align: center;
+    color: yellow;
+    margin-top: 3%;
+}
+.head2{
+    font-family: sans-serif;
+    text-align: center;
+    color: white;
+    letter-spacing: 2px;
+    
+}
+.line hr{
+    align-items: center;
+    background-color: yellow;
+    width: 150px;
+    height: 1px;
+    margin-bottom: 25px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.container .box1{
+    color: white;
+    width: 220px;
+    height: 320px ;
+    background-color:rgb(146, 60, 170);
+    padding:25px;
+    margin-left: 10px;
+}
+.container .box2{
+    color: white;
+    width: 220px;
+    height: 320px ;
+    background-color: rgb(146, 60, 170);
+    padding:25px;
+    margin-left: 10px;
+}
+.container .box3{
+    color: white;
+    width: 220px;
+    height: 320px ;
+    background-color: rgb(146, 60, 170);
+    padding:25px;
+    margin-left: 10px;
+}
+
+.img1 img{
+ width: 220px;
+ height: 150px;
+ object-fit: cover;
+ display: block;
+}
+.img2 img{
+ width: 220px;
+ height: 150px;
+ object-fit: cover;
+ display: block;
+}
+.img3 img{
+ width: 220px;
+ height: 150px;
+ object-fit: cover;
+ display: block;
+}
+.h21 {
+    color: rgb(220, 176, 93);
+    font-weight: 120;
+
+}
+.h22 {
+    color: rgb(220, 176, 93);
+    font-weight: 120;
+
+}
+.h23 {
+    color: rgb(220, 176, 93);
+    font-weight: 120;
+
+}
+.container button{
+    margin-top: 10px;
+    padding: 1opx;
+    background-color:yellow;
+    width: 70px;
+    height: 28px;
+}
